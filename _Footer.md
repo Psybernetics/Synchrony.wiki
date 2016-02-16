@@ -1,1 +1,1 @@
-[Synchrony.link](http://synchrony.link)
+[synchrony.link](http://synchrony.link)
